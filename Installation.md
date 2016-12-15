@@ -1,5 +1,3 @@
-## Installation
-
 To install this update your composer.json file to require
 
 ```json
