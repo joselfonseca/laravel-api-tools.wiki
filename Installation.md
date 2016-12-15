@@ -1,0 +1,17 @@
+## Installation
+
+To install this update your composer.json file to require
+
+```json
+    "joselfonseca/laravel-api-tools" : "~2.0"
+```
+Once the dependencies have been downloaded, add the service provider to your config/app.php file
+
+```php
+    'providers' => [
+        ...
+        Joselfonseca\LaravelApiTools\Providers\LaravelApiToolsServiceProvider::class
+        ...
+    ]
+```
+You are done with the installation!
